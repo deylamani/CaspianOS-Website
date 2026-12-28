@@ -1,47 +1,63 @@
 # CaspianOS Website
 
-A responsive, dark-themed static website for the CaspianOS project.
+Official website of **CaspianOS**, an independent operating system project developed by Rambod Ostovari Deylamani.
 
-## Project structure
+🌐 **Website:** [CaspianOS](https://deylamani.github.io/CaspianOS-Website/)
+
+## About
+
+CaspianOS is an independent operating system project focused on building a custom computing environment, with its own kernel, system components, applications, and desktop experience.
+
+This repository contains the official CaspianOS website, where visitors can explore the project, learn about its development, and discover its features.
+
+## Features
+
+- Modern dark-themed design
+- Responsive website layout
+- Dedicated CaspianOS information pages
+- Project documentation and resources
+- Lightweight HTML, CSS, and JavaScript
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## Repository Structure
 
 ```text
 CaspianOS-Website/
 ├── index.html
-├── styles.css
-├── script.js
-├── README.md
-└── assets/
-    └── favicon.svg
+├── styles/
+├── scripts/
+├── assets/
+└── README.md
 ```
 
-## Run locally
+*The structure above is a general overview.*
 
-No build tools or package installation are required.
+## Hosting
 
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
+The website is hosted using **GitHub Pages**.
 
-For a local development server, run:
+## Developer
 
-```bash
-python3 -m http.server 8000
-```
+**Rambod Ostovari Deylamani**
 
-Then visit `http://localhost:8000`.
+Founder and developer of CaspianOS.
 
-## Deploy with GitHub Pages
+GitHub: [@deylamani](https://github.com/deylamani)
 
-1. Create a GitHub repository named `CaspianOS-Website`.
-2. Upload the contents of this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
+## Related Repository
 
-The site uses plain HTML, CSS, and JavaScript. No build step is needed.
+- [CaspianOS](https://github.com/deylamani/CaspianOS)
 
-## Before publishing
+## License
 
-- Confirm the project description and component status.
-- Add real CaspianOS screenshots to `assets/` when available.
-- Add release/download links only when public builds are available.
-- Add the project's actual license and contribution links when confirmed.
+See the repository's license information for applicable terms.
+
+---
+
+**CaspianOS — Built from the ground up.**
